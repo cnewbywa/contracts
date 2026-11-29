@@ -1,0 +1,3 @@
+# Dependency build scripts run only when allowed here.
+allowBuilds:
+  "@scarf/scarf": false # install-time telemetry

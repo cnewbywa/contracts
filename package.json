@@ -1,0 +1,22 @@
+{
+  "name": "@cnewbywa/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "lint:rest": "REDOCLY_TELEMETRY=off REDOCLY_SUPPRESS_UPDATE_NOTICE=true redocly lint openapi/*.yaml",
+    "lint:asyncapi": "node scripts/check-asyncapi.mjs",
+    "lint:avro": "node scripts/check-avro.mjs",
+    "test": "pnpm run lint:rest && pnpm run lint:asyncapi && pnpm run lint:avro"
+  },
+  "devDependencies": {
+    "@asyncapi/parser": "3.6.6",
+    "@redocly/cli": "2.84.0",
+    "avsc": "5.7.9"
+  }
+}

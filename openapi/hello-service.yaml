@@ -1,0 +1,51 @@
+openapi: 3.1.0
+info:
+  title: hello-service
+  version: 0.1.0
+  description: Placeholder service that proves the delivery pipeline.
+  license:
+    name: Apache-2.0
+    identifier: Apache-2.0
+servers:
+  - url: /
+security: []
+paths:
+  /hello:
+    get:
+      operationId: getGreeting
+      summary: Greet the caller
+      responses:
+        "200":
+          description: The greeting
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Greeting"
+        "400":
+          description: The request was not understood
+          content:
+            application/problem+json:
+              schema:
+                $ref: "#/components/schemas/Problem"
+components:
+  schemas:
+    Greeting:
+      type: object
+      required: [service, message]
+      properties:
+        service:
+          type: string
+        message:
+          type: string
+    Problem:
+      description: RFC 9457 problem details
+      type: object
+      properties:
+        type:
+          type: string
+        title:
+          type: string
+        status:
+          type: integer
+        detail:
+          type: string

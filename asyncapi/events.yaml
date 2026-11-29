@@ -1,0 +1,10 @@
+# Domain events. The first ones arrive with Kafka in phase 2.
+asyncapi: 3.0.0
+info:
+  title: Domain events
+  version: 0.1.0
+  description: Events that services publish to each other.
+  license:
+    name: Apache-2.0
+channels: {}
+operations: {}

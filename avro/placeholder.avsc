@@ -1,0 +1,7 @@
+{
+  "type": "record",
+  "name": "Placeholder",
+  "namespace": "io.github.cnewbywa.events",
+  "doc": "Keeps the schema check wired until the first domain event exists.",
+  "fields": [{ "name": "id", "type": { "type": "string", "logicalType": "uuid" } }]
+}
