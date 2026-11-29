@@ -10,6 +10,10 @@ jobs:
     uses: cnewbywa/.github/.github/workflows/repo-checks.yml@main
   test:
     uses: cnewbywa/.github/.github/workflows/node-ci.yml@main
+  sonar:
+    uses: cnewbywa/.github/.github/workflows/sonar.yml@main
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
   codeql:
     permissions:
       contents: read
