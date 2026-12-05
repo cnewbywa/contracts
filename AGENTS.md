@@ -10,3 +10,7 @@ Plans: https://github.com/cnewbywa/platform-plans (read-only mirror).
 ## Non-negotiables
 
 - Stays implementation-neutral; changes stay backward compatible.
+
+## Skills
+
+- Skill stack: core, review (from `ai-skills`).
